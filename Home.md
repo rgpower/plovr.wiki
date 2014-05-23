@@ -1,4 +1,6 @@
-# customized plovr: a Closure build tool
+# plovr: thanks to [Michael Bolin](https://github.com/bolinfest) et al for creating plovr.
+
+## plovr + reverse proxy + cors + parallel unit tests
 
 This is a custom plovr build that is tailored to the needs of celtx.com developers.  I place it here publicly in case there might be some useful parts for others.
 
@@ -109,4 +111,3 @@ from the closure-library itself.
 ### Multi-threaded unit test execution
 
 This allows plor to run unit tests with some parallelism.  Seems to speed up test execution quite a bit.
-

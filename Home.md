@@ -93,7 +93,7 @@ in any directories that contain module inputs for files that have names that end
 
 ### [Configurable warnings](/rgpower/plovr/tree/suppress-warnings)
 
-Enables plovr to filter out warnings for specific files/path via regex pattern.  For example, warnings
+Enables plovr to suppress/ignore warnings for specific files/path via regex pattern.  For example, warnings
 from the closure-library itself.
 
 ```javascript

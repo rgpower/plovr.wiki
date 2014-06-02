@@ -110,6 +110,6 @@ from the closure-library itself.
   ],
 ```
 
-### Multi-threaded unit test execution
+### [Multi-threaded unit test execution](/rgpower/plovr/tree/multi-thread-tests)
 
 This allows plor to run unit tests with some parallelism.  Seems to speed up test execution quite a bit.

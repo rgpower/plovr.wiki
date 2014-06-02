@@ -1,16 +1,13 @@
 # plovr: a Closure build tool
 
-### thanks to [Michael Bolin](https://github.com/bolinfest) et al for plovr.
-
-## plovr + reverse proxy + cors + parallel unit tests
-
-This is a custom plovr build that is tailored to the needs of celtx.com developers.  I place it here publicly in case there might be some useful parts for others.
+This is a custom plovr build that is tailored to the needs of celtx.com developers.  I place it publically in
+case there might be some useful parts for others.
 
 ## Here are some parts that others may find useful
 
 ### [CORS + X-Forwarded... reverse proxy support](/rgpower/plovr/tree/reverse-proxy-and-cors)
 
-This allows plovr to be placed behind a reverse proxy and also enable CORS.  Paths returned by plovr for inputs
+Enables plovr to be placed behind a reverse proxy and also enable CORS.  Paths returned by plovr for inputs
 and module dependencies will have their hostname, protocol, and port fully controlled by the reverse proxy headers:
 
 * X-Forwarded-Host
@@ -58,7 +55,7 @@ The idea then is to place plovr behind a reverse proxy (for e.g. nginx) and conf
 
 ### [XLF translation support for Soy Templates](/rgpower/plovr/tree/soy-translation)
 
-This allows plovr to serve localized templates, even in RAW mode.
+Enables plovr to serve localized templates, even in RAW mode.
 
 ```javascript
 // plovr.cfg
@@ -75,7 +72,7 @@ This allows plovr to serve localized templates, even in RAW mode.
 
 ### [Configurable WebDriver with unit test auto-discovery for modules](/rgpower/plovr/tree/webdriver-enhancements)
 
-This allows plovr to supply capability info to WebDriver.  Also plovr will search for module-related unit tests
+Enables plovr to supply capability info to WebDriver.  Also plovr will search for module-related unit tests
 in any directories that contain module inputs for files that have names that end in _test.js
 
 ```javascript
@@ -96,7 +93,7 @@ in any directories that contain module inputs for files that have names that end
 
 ### [Configurable warnings](/rgpower/plovr/tree/suppress-warnings)
 
-This allows to plovr to filter out warnings for specific files/path via regex pattern.  For example, warnings
+Enables plovr to filter out warnings for specific files/path via regex pattern.  For example, warnings
 from the closure-library itself.
 
 ```javascript
@@ -112,4 +109,4 @@ from the closure-library itself.
 
 ### [Multi-threaded unit test execution](/rgpower/plovr/tree/multi-thread-tests)
 
-This allows plor to run unit tests with some parallelism.  Seems to speed up test execution quite a bit.
+Enables plor to run unit tests with some parallelism.  Seems to speed up test execution quite a bit.

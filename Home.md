@@ -1,6 +1,6 @@
 # plovr: a Closure build tool
 
-### thanks to [Michael Bolin](https://github.com/bolinfest) et al for creating plovr.
+### thanks to [Michael Bolin](https://github.com/bolinfest) et al for plovr.
 
 ## plovr + reverse proxy + cors + parallel unit tests
 

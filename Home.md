@@ -8,7 +8,7 @@ This is a custom plovr build that is tailored to the needs of celtx.com develope
 
 ## Here are some parts that others may find useful
 
-### CORS + X-Forwarded... reverse proxy support
+### [CORS + X-Forwarded... reverse proxy support](/rgpower/plovr/tree/reverse-proxy-and-cors)
 
 This allows plovr to be placed behind a reverse proxy and also enable CORS.  Paths returned by plovr for inputs
 and module dependencies will have their hostname, protocol, and port fully controlled by the reverse proxy headers:
@@ -56,7 +56,7 @@ The idea then is to place plovr behind a reverse proxy (for e.g. nginx) and conf
     } 
 ```
 
-### XLF translation support for Soy Templates
+### [XLF translation support for Soy Templates](/rgpower/plovr/tree/soy-translation)
 
 This allows plovr to serve localized templates, even in RAW mode.
 
@@ -73,7 +73,7 @@ This allows plovr to serve localized templates, even in RAW mode.
 }
 ```
 
-### Configurable WebDriver with unit test auto-discovery for modules
+### [Configurable WebDriver with unit test auto-discovery for modules](/rgpower/plovr/tree/webdriver-enhancements)
 
 This allows plovr to supply capability info to WebDriver.  Also plovr will search for module-related unit tests
 in any directories that contain module inputs for files that have names that end in _test.js
@@ -94,7 +94,7 @@ in any directories that contain module inputs for files that have names that end
 }
 ```
 
-### Configurable warnings
+### [Configurable warnings](/rgpower/plovr/tree/suppress-warnings)
 
 This allows to plovr to filter out warnings for specific files/path via regex pattern.  For example, warnings
 from the closure-library itself.

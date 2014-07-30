@@ -1,11 +1,8 @@
-# plovr: a Closure build tool
-
-This is a custom plovr build that is tailored to the needs of celtx.com developers.  I place it publically in
-case there might be some useful parts for others.
+This is a custom [plovr](http://plovr.org) build that is tailored to the needs of [celtx.com](https://www.celtx.com) developers.
 
 ## Here are some parts that others may find useful
 
-### [CORS + X-Forwarded... reverse proxy support](/rgpower/plovr/tree/reverse-proxy-and-cors)
+### [CORS and reverse proxy support](/rgpower/plovr/tree/reverse-proxy-and-cors)
 
 Enables plovr to be placed behind a reverse proxy and also enable CORS.  Paths returned by plovr for inputs
 and module dependencies will have their hostname, protocol, and port fully controlled by the reverse proxy headers:
@@ -53,7 +50,7 @@ The idea then is to place plovr behind a reverse proxy (for e.g. nginx) and conf
     } 
 ```
 
-### [XLF translation support for Soy Templates](/rgpower/plovr/tree/soy-translation)
+### [XLF translation for Soy Templates](/rgpower/plovr/tree/soy-translation)
 
 Enables plovr to serve localized templates, even in RAW mode.
 
@@ -91,7 +88,7 @@ in any directories that contain module inputs for files that have names that end
 }
 ```
 
-### [Configurable warnings](/rgpower/plovr/tree/suppress-warnings)
+### [Suppress warnings for individual files and more](/rgpower/plovr/tree/suppress-warnings)
 
 Enables plovr to suppress/ignore warnings for specific files/path via regex pattern.  For example, warnings
 from the closure-library itself.
@@ -107,6 +104,6 @@ from the closure-library itself.
   ],
 ```
 
-### [Multi-threaded unit test execution](/rgpower/plovr/tree/multi-thread-tests)
+### [Multithreaded unit tests](/rgpower/plovr/tree/multi-thread-tests)
 
 Enables plor to run unit tests with some parallelism.  Seems to speed up test execution quite a bit.
